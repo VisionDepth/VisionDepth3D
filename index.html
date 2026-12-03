@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>VisionDepth3D | Hybrid 3D · 2026</title>
+  <title>VisionDepth3D v5.3 | Hybrid 3D · 2026</title>
   <meta name="description" content="VisionDepth3D is a local 2D-to-3D conversion suite with a functional Free tier and a $59.99 USD one-time Pro license for advanced stereo rendering, AI depth workflows, batch tools, VR output, and creator-focused production controls." />
 
   <meta property="og:title" content="VisionDepth3D — Cinematic 2D to 3D Conversion Software" />
@@ -2267,6 +2267,22 @@
     .vault-download { display:flex; align-items:center; flex-wrap:wrap; gap:14px; margin-top:12px; }
     .vault-download span { color:var(--muted); font-size:14px; }
     @media(max-width:1180px) { #visionvault .vault-grid { grid-template-columns:1fr; } }
+
+    /* Community updates: official Reddit embeds */
+    #updates { scroll-margin-top: calc(var(--nav-h) + 16px); }
+    .updates-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.68fr); gap:22px; align-items:start; }
+    .update-panel { min-width:0; padding:24px; border:1px solid var(--line-strong); border-radius:8px; background:linear-gradient(145deg,#0c1428,#070b19); box-shadow:var(--glow); }
+    .update-panel h3 { margin:0 0 12px; }
+    .update-panel p { color:var(--muted); margin-bottom:16px; }
+    .update-embed { min-width:0; width:100%; }
+    .update-embed blockquote { margin:0; padding:18px; border:1px solid var(--line); border-radius:6px; color:var(--muted); }
+    .update-embed blockquote a { color:var(--accent); text-decoration:underline; }
+    .update-embed iframe { max-width:100%; }
+    .update-panel .btn { white-space:normal; text-align:center; }
+    .updates-actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .update-panel .mini-label { color:var(--accent); }
+    @media(max-width:900px) { .updates-grid { grid-template-columns:1fr; } }
+    @media(max-width:560px) { .update-panel { padding:16px; } .updates-actions .btn { width:100%; } }
   </style>
 </head>
 <body>
@@ -2288,6 +2304,7 @@
       </button>
 
       <div class="nav-links" id="navLinks">
+        <a href="#updates">Updates</a>
         <a href="#features">Features</a>
         <a href="#workflow">Workflow</a>
         <a href="#why">Why VisionDepth3D</a>
@@ -2302,39 +2319,39 @@
 
   <header class="hero">
     <div class="container">
-      <div class="edition-bar"><span>VISIONDEPTH3D / 2026</span><span>LOCAL PROCESSING · CINEMA &amp; VR</span></div>
+      <div class="edition-bar"><span>VISIONDEPTH3D / V5.3</span><span>LOCAL PROCESSING · CINEMA &amp; VR</span></div>
       <figure class="hero-banner">
         <img src="assets/visiondepth3d-2026-banner.png" width="2048" height="682" fetchpriority="high" alt="VisionDepth3D: All-in-one 2D-to-3D suite. Neon cyan and magenta city with a futuristic motorcycle. AI depth mapping, custom stereo logic, depth tools and cinema in VR." />
       </figure>
       <div class="stats-strip" aria-label="2026 project statistics">
         <div class="project-stat"><strong>29.6K<span>+</span></strong><span>Historical downloads</span></div>
-        <a class="project-stat" href="https://github.com/VisionDepth/VisionDepth3D"><strong>349</strong><span>GitHub stars</span></a>
+        <a class="project-stat" href="https://github.com/VisionDepth/VisionDepth3D"><strong>353</strong><span>GitHub stars</span></a>
         <div class="project-stat"><strong>3.13</strong><span>Python</span></div>
       </div>
       <div class="hero-grid">
         <div class="hero-copy reveal">
-          <span class="eyebrow">2026 · All-in-one 2D-to-3D suite</span>
+          <span class="eyebrow">v5.3 available · All-in-one 2D-to-3D suite</span>
           <h1 class="title-xl">This is <span class="text-gradient">Hybrid 3D.</span></h1>
           <p class="lead">
             Built from AI depth + custom stereo logic. Designed for cinema in VR. Turn your 2D films and videos into immersive stereoscopic experiences, with creative control and processing on your own PC.
           </p>
 
           <div class="hero-actions">
-            <a class="btn primary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/CUDA-v5.2.0" id="heroDownloadCUDA">
+            <a class="btn primary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/CUDA-v5.3" id="heroDownloadCUDA">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                 <path d="M12 3v11"></path>
                 <path d="M7.5 10.5 12 15l4.5-4.5"></path>
                 <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
               </svg>
-              Download Windows · CUDA
+              Download v5.3 · CUDA
             </a>
-                <a class="btn secondary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/DirectML-v5.2.0" id="heroDownloadDirectML">
+                <a class="btn secondary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/DirectML-v5.3.0" id="heroDownloadDirectML">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                 <path d="M12 3v11"></path>
                 <path d="M7.5 10.5 12 15l4.5-4.5"></path>
                 <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
               </svg>
-              Download Windows · DirectML
+              Download v5.3 · DirectML
             </a>
             <a class="btn secondary" href="https://visiondepth3dstudios.lemonsqueezy.com/checkout/buy/763ad0bb-c28b-4f68-b212-746d021d409c" id="heroPro">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -2396,6 +2413,49 @@
   </header>
 
   <main id="main-content">
+    <!-- Community updates: replace the featured Reddit blockquote with the next post's Share > Embed code. Keep only one widgets.js script. -->
+    <section class="section" id="updates" aria-labelledby="updates-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Community &amp; development</span>
+          <h2 class="title-lg" id="updates-title">What's <span class="text-gradient">new.</span></h2>
+          <p class="lead">Release announcements, development updates and 3D showcases, straight from the VisionDepth3D community.</p>
+        </div>
+        <div class="updates-grid">
+          <article class="update-panel">
+            <div class="mini-label">Featured announcement</div>
+            <div class="update-embed">
+              <!-- FEATURED REDDIT POST: replace this blockquote for the next announcement. -->
+              <blockquote class="reddit-embed-bq" data-embed-theme="dark" data-embed-height="500">
+                <a href="https://www.reddit.com/r/VisionDepth3D/comments/1y6k3pv/visiondepth3d_v53_is_out_halfsbs_for_live_3d/">VisionDepth3D v5.3 is out! Half-SBS for Live 3D, local depth models, and batch processing fixes</a><br>
+                by <a href="https://www.reddit.com/user/Any_Nebula5039/">u/Any_Nebula5039</a> in <a href="https://www.reddit.com/r/VisionDepth3D/">r/VisionDepth3D</a>
+              </blockquote>
+            </div>
+            <script async src="https://embed.reddit.com/widgets.js" charset="UTF-8"></script>
+          </article>
+          <aside class="update-panel">
+            <div class="mini-label">Latest release · v5.3</div>
+            <h3 class="title-md">New in VisionDepth3D.</h3>
+            <ul class="feature-list" style="margin:0; padding:0; list-style:none;">
+              <li><span>Live 3D Half-SBS preview and streaming (Pro)</span></li>
+              <li><span>Depth Engine folder processing and unique output names</span></li>
+              <li><span>Supported local depth model imports (Pro)</span></li>
+              <li><span>Improved stereo controls, SDR sharpening and SBS diagnostics</span></li>
+              <li><span>Refined Depth Blender presets and edge handling</span></li>
+            </ul>
+            <div class="mini-label">Stay connected</div>
+            <h3 class="title-md">Follow the development.</h3>
+            <p>Join the community to discover new releases, share your conversions, ask questions and provide feedback. Find downloads and technical release notes on GitHub.</p>
+            <div class="updates-actions">
+              <a class="btn primary" href="https://www.reddit.com/r/VisionDepth3D/" target="_blank" rel="noopener noreferrer">Join r/VisionDepth3D</a>
+              <a class="btn secondary" href="https://github.com/VisionDepth/VisionDepth3D/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+
     <section class="section" id="features">
       <div class="container">        <div class="hero-panel" id="interface-preview" hidden>
           <div class="panel-topbar">
@@ -2467,8 +2527,8 @@
             </p>
             <div class="feature-list">
               <span>Support for 25+ depth model paths and workflows</span>
-              <span>Compatible with PyTorch and ONNX-based setups</span>
-              <span>Built for experimentation, refinement, and local control</span>
+              <span>Pro: import supported Depth Anything V2 checkpoints, ONNX files and local model folders</span>
+              <span>Improved model readiness and preview generation</span>
             </div>
           </article>
 
@@ -2492,7 +2552,7 @@
               </svg>
             </div>
             <h3>Depth Blending &amp; Refinement</h3>
-            <p>Combine depth maps from different AI models and refine the result before generating your 3D video.</p>
+            <p>Combine depth maps from different AI models with improved Legacy preset handling and refined Edge Protection before generating stereo output.</p>
           </article>
 
           <article class="feature-card small reveal">
@@ -2502,7 +2562,7 @@
               </svg>
             </div>
             <h3>Live 3D Preview</h3>
-            <p>Preview stereo output in real time across desktop and external display workflows.</p>
+            <p>Preview and stream stereo output in real time with Full-SBS or Half-SBS layouts (Pro).</p>
           </article>
 
           <article class="feature-card small reveal">
@@ -2513,7 +2573,7 @@
               </svg>
             </div>
             <h3>Batch Rendering</h3>
-            <p>Process folders, matched video-depth pairs, and larger media jobs with progress tracking.</p>
+            <p>Process folders and matched video-depth pairs with progress tracking. Depth Engine batch processing now preserves existing outputs with unique filenames.</p>
           </article>
 
           <article class="feature-card small reveal">
@@ -2550,7 +2610,7 @@
             </div>
             <h3>Advanced Rendering Controls</h3>
             <p>
-              Fine-tune windowing, zero parallax behavior, edge handling, scene response, and export options for a more deliberate and comfortable 3D presentation.
+              Fine-tune windowing, zero parallax, Close Pop-Out, foreground curvature and manual Screen Depth with improved preset synchronization and stereo controls.
             </p>
           </article>
         </div>
@@ -2736,8 +2796,8 @@
               </ul>
 
               <div class="tier-actions">
-                <a class="btn secondary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/CUDA-v5.1.0" id="pricingFreeCUDA">Download Free · CUDA</a>
-                <a class="btn secondary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/DirectML-v5.1.0" id="pricingFreeDirectML">Download Free · DirectML</a>
+                <a class="btn secondary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/CUDA-v5.3" id="pricingFreeCUDA">Download Free v5.3 · CUDA</a>
+                <a class="btn secondary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/DirectML-v5.3.0" id="pricingFreeDirectML">Download Free v5.3 · DirectML</a>
                 <div class="tier-fineprint">Free exports include a VisionDepth3D watermark.</div>
               </div>
             </article>
@@ -2768,6 +2828,7 @@
                 <li>VR, VR180, passive interlaced, and Live 3D workflows</li>
                 <li>Real-ESRGAN, higher FPS multipliers, and threaded processing</li>
                 <li>Job queue, advanced encoding, and expanded model access</li>
+                <li>Import supported local depth models</li>
                 <li>Individual professional and commercial use</li>
               </ul>
 
@@ -2840,7 +2901,12 @@
                     <td><span class="tier-yes">Included</span></td>
                   </tr>
                   <tr>
-                    <td>Live 3D and job queue</td>
+                    <td>Local depth model import</td>
+                    <td><span class="tier-locked">Locked</span></td>
+                    <td><span class="tier-yes">Included</span></td>
+                  </tr>
+                  <tr>
+                    <td>Live 3D (Full/Half-SBS) and job queue</td>
                     <td><span class="tier-locked">Locked</span></td>
                     <td><span class="tier-yes">Included</span></td>
                   </tr>
@@ -2871,7 +2937,7 @@
         <div class="download-shell reveal">
           <div class="section-head" style="margin-bottom:26px;">
             <span class="eyebrow">Download and activate</span>
-            <h2 class="title-lg">Download Free now. <span class="text-gradient">Upgrade inside the same app.</span></h2>
+            <h2 class="title-lg">Download v5.3. <span class="text-gradient">Choose your GPU build.</span></h2>
             <p class="lead">
               Install VisionDepth3D Free to test the core local workflow. When you purchase Pro for $59.99 USD, activate your license key in the same desktop application to unlock the complete production toolset.
             </p>
@@ -2880,21 +2946,21 @@
           <div class="download-grid">
             <div class="download-main">
               <div class="download-actions">
-                <a class="btn primary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/CUDA-v5.1.0" id="dlWinCUDA">
+                <a class="btn primary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/CUDA-v5.3" id="dlWinCUDA">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                     <path d="M12 3v11"></path>
                     <path d="M7.5 10.5 12 15l4.5-4.5"></path>
                     <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
                   </svg>
-                  Download Windows · CUDA
+                  Download v5.3 · CUDA
                 </a>
-                <a class="btn secondary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/DirectML-v5.1.0" id="dlWinDirectML">
+                <a class="btn secondary" href="https://github.com/VisionDepth/VisionDepth3D/releases/tag/DirectML-v5.3.0" id="dlWinDirectML">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                     <path d="M12 3v11"></path>
                     <path d="M7.5 10.5 12 15l4.5-4.5"></path>
                     <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
                   </svg>
-                  Download Windows · DirectML
+                  Download v5.3 · DirectML
                 </a>
                 <a class="btn secondary" href="https://visiondepth3dstudios.lemonsqueezy.com/checkout/buy/763ad0bb-c28b-4f68-b212-746d021d409c" id="dlPro">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -2917,8 +2983,8 @@
                   <ul>
                     <li>Windows 10 or 11 desktop workflow</li>
                     <li>16 GB RAM recommended for smoother media handling</li>
-                    <li>NVIDIA GTX 10 series or newer recommended</li>
-                    <li>CUDA acceleration for stronger processing speed</li>
+                    <li>CUDA: supported NVIDIA GPUs, including Subpixel Z-Splat rendering</li>
+                    <li>DirectML: supported AMD and Intel GPUs, using Classic Stereo Warp</li>
                   </ul>
                 </div>
 
@@ -2945,6 +3011,10 @@
                 </ul>
               </div>
 
+              <div class="signal-card">
+                <h3>Installing or upgrading to v5.3</h3>
+                <p>Choose the appropriate GPU build. When upgrading, uninstall your previous build first. Download the installer EXE and all accompanying BIN files for that same build, place them together in one folder, and run the installer.</p>
+              </div>
               <div class="signal-card">
                 <h3>Pro activation</h3>
                 <p>
@@ -3020,14 +3090,14 @@
             <details>
               <summary>Does VisionDepth3D run on AMD or Apple GPUs?</summary>
               <p>
-                VisionDepth3D can run on CPU across supported environments, but GPU acceleration is currently centered on NVIDIA through CUDA and ONNX-oriented workflows. Alternative backends may be possible where supported, while broader Apple Silicon and expanded GPU options remain future-facing development targets.
+                VisionDepth3D v5.3 offers two Windows builds. CUDA is recommended for supported NVIDIA GPUs and includes Subpixel Z-Splat rendering. DirectML targets supported AMD and Intel GPUs and uses Classic Stereo Warp. A native Apple Silicon build is not currently offered.
               </p>
             </details>
 
             <details>
               <summary>Can I use my own depth model?</summary>
               <p>
-                Yes. Advanced users can add compatible model weights and integrate supported depth workflows depending on the model format. Both PyTorch and ONNX-oriented paths are part of the broader design philosophy for flexible local experimentation.
+                Yes. Pro users can import supported Depth Anything V2 checkpoints, compatible ONNX files and supported model folders in v5.3. Use Open Weights Folder to locate the model directory and Refresh Models to rescan it. Arbitrary model architectures are not guaranteed to work.
               </p>
             </details>
 
@@ -3048,7 +3118,7 @@
             <details>
               <summary>What does upgrading to Pro unlock?</summary>
               <p>
-                Pro removes the Free-tier video-length, output-height, and watermark limits. It also unlocks batch workflows, advanced keyframes, scene detection, advanced stereo and encoding controls, VR and VR180 output, passive interlaced output, Live 3D, full Depth Blender workflows, Real-ESRGAN, higher FPS multipliers, threaded processing, the job queue, and expanded official model access.
+                Pro removes the Free-tier video-length, output-height, and watermark limits. It also unlocks batch workflows, advanced keyframes, scene detection, advanced stereo and encoding controls, VR and VR180 output, passive interlaced output, Live 3D, full Depth Blender workflows, Real-ESRGAN, higher FPS multipliers, threaded processing, the job queue, expanded official model access, and supported local depth model imports. Live 3D supports Full-SBS and Half-SBS preview and streaming.
               </p>
             </details>
 
@@ -3062,7 +3132,7 @@
             <details>
               <summary>Where can I get support or follow development?</summary>
               <p>
-                Support and project visibility are available through GitHub, the Itch.io page, and related project channels. Those platforms are the best places to track updates, releases, and issue reporting.
+                Follow release announcements in the Updates section or on Reddit, and use GitHub for downloads, release notes and issue reporting. The Itch.io page is also available.
               </p>
             </details>
           </div>
@@ -3138,6 +3208,7 @@
 
         <div class="footer-links">
           <a href="https://github.com/VisionDepth/VisionDepth3D" id="footerGithub">GitHub</a>
+          <a href="https://www.reddit.com/r/VisionDepth3D/" target="_blank" rel="noopener noreferrer">Reddit</a>
           <a href="https://visiondepth3d.itch.io/visiondepth3d" id="footerItch">Itch.io</a>
           <a href="#pricing">Free vs Pro</a>
           <a href="#download">Download</a>
@@ -3152,8 +3223,8 @@
       itch: "https://visiondepth3d.itch.io/visiondepth3d",
       proPurchase: "https://visiondepth3dstudios.lemonsqueezy.com/checkout/buy/763ad0bb-c28b-4f68-b212-746d021d409c",
       github: "https://github.com/VisionDepth/VisionDepth3D",
-      cuda: "https://github.com/VisionDepth/VisionDepth3D/releases/tag/CUDA-v5.1.0",
-      directml: "https://github.com/VisionDepth/VisionDepth3D/releases/tag/DirectML-v5.1.0"
+      cuda: "https://github.com/VisionDepth/VisionDepth3D/releases/tag/CUDA-v5.3",
+      directml: "https://github.com/VisionDepth/VisionDepth3D/releases/tag/DirectML-v5.3.0"
     };
 
     function applyLinks() {
